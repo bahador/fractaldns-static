@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1795877460 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1795906320 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Nov 2026 14:51 UTC
-; Version: 2026.1128.1451.57
+; Last modified: 28 Nov 2026 22:52 UTC
+; Version: 2026.1128.2252.27
 ; Syntax: RPZ
-; Number of entries: 19434
+; Number of entries: 19428
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -5091,6 +5091,8 @@ linksimplify.com CNAME .
 *.linksimplify.com CNAME .
 linkslave.com CNAME .
 *.linkslave.com CNAME .
+linksminify.com CNAME .
+*.linksminify.com CNAME .
 linksnapro.com CNAME .
 *.linksnapro.com CNAME .
 linksshortener.com CNAME .
@@ -7083,8 +7085,6 @@ url77xx.com CNAME .
 *.url77xx.com CNAME .
 url7x.com CNAME .
 *.url7x.com CNAME .
-url84.com CNAME .
-*.url84.com CNAME .
 urlah.com CNAME .
 *.urlah.com CNAME .
 urlao.com CNAME .
@@ -7503,8 +7503,6 @@ xmfjny.com CNAME .
 *.xmfjny.com CNAME .
 xn--bj0bm0rf3a.xn--bm4b52j.com CNAME .
 *.xn--bj0bm0rf3a.xn--bm4b52j.com CNAME .
-xn--jvrr59b7kt3rm.com CNAME .
-*.xn--jvrr59b7kt3rm.com CNAME .
 xortly.com CNAME .
 *.xortly.com CNAME .
 xoxourl.com CNAME .
@@ -7933,8 +7931,6 @@ qrco.de CNAME .
 *.qrco.de CNAME .
 quick2.de CNAME .
 *.quick2.de CNAME .
-r303.de CNAME .
-*.r303.de CNAME .
 s.rlp.de CNAME .
 *.s.rlp.de CNAME .
 s04.de CNAME .
@@ -17965,8 +17961,6 @@ ovh.to CNAME .
 *.ovh.to CNAME .
 paths.to CNAME .
 *.paths.to CNAME .
-paut.to CNAME .
-*.paut.to CNAME .
 philips.to CNAME .
 *.philips.to CNAME .
 pjps.to CNAME .

@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1795854000 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1795907700 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Badware Hoster - guards against malicious hosting services!
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Nov 2026 08:20 UTC
-; Version: 2026.1128.0820.54
+; Last modified: 28 Nov 2026 23:15 UTC
+; Version: 2026.1128.2315.24
 ; Syntax: RPZ
-; Number of entries: 2786
+; Number of entries: 2806
 ;
 come.ac CNAME .
 *.come.ac CNAME .
@@ -204,16 +204,22 @@ cloud-ip.cc CNAME .
 *.cloud-ip.cc CNAME .
 cloudns.cc CNAME .
 *.cloudns.cc CNAME .
-surfblocked.co.cc CNAME .
-*.surfblocked.co.cc CNAME .
+co.cc CNAME .
+*.co.cc CNAME .
+cz.cc CNAME .
+*.cz.cc CNAME .
 flu.cc CNAME .
 *.flu.cc CNAME .
 freehosting.cc CNAME .
 *.freehosting.cc CNAME .
+gmz.cc CNAME .
+*.gmz.cc CNAME .
 ibiz.cc CNAME .
 *.ibiz.cc CNAME .
 ispot.cc CNAME .
 *.ispot.cc CNAME .
+kre.cc CNAME .
+*.kre.cc CNAME .
 lihi3.cc CNAME .
 *.lihi3.cc CNAME .
 sryze.cc CNAME .
@@ -222,6 +228,8 @@ ssur.cc CNAME .
 *.ssur.cc CNAME .
 sylu.cc CNAME .
 *.sylu.cc CNAME .
+thd.cc CNAME .
+*.thd.cc CNAME .
 tld.cc CNAME .
 *.tld.cc CNAME .
 topurl.cc CNAME .
@@ -430,6 +438,8 @@ beplaced.com CNAME .
 *.beplaced.com CNAME .
 bestsharing.com CNAME .
 *.bestsharing.com CNAME .
+bidiurl.com CNAME .
+*.bidiurl.com CNAME .
 billblett.com CNAME .
 *.billblett.com CNAME .
 free.bizhat.com CNAME .
@@ -526,6 +536,8 @@ sitebeat.crazydomains.com CNAME .
 *.sitebeat.crazydomains.com CNAME .
 ctempurl.com CNAME .
 *.ctempurl.com CNAME .
+curryfielddistribution.com CNAME .
+*.curryfielddistribution.com CNAME .
 cutedrive.com CNAME .
 *.cutedrive.com CNAME .
 cyberbree.com CNAME .
@@ -998,6 +1010,8 @@ via0.com CNAME .
 *.via0.com CNAME .
 vuzelia.com CNAME .
 *.vuzelia.com CNAME .
+w0of-woof.com CNAME .
+*.w0of-woof.com CNAME .
 w3spaces.com CNAME .
 *.w3spaces.com CNAME .
 webaccess-alert.com CNAME .
@@ -1368,6 +1382,8 @@ zustimmen.de CNAME .
 *.zustimmen.de CNAME .
 zx9.de CNAME .
 *.zx9.de CNAME .
+asset-cdn.dev CNAME .
+*.asset-cdn.dev CNAME .
 delegated-ipfs.dev CNAME .
 *.delegated-ipfs.dev CNAME .
 edgeone.dev CNAME .
@@ -1384,6 +1400,8 @@ ipfs.orbitor.dev CNAME .
 *.ipfs.orbitor.dev CNAME .
 latam.orbitor.dev CNAME .
 *.latam.orbitor.dev CNAME .
+wavesnetwork.dev CNAME .
+*.wavesnetwork.dev CNAME .
 webwave.dev CNAME .
 *.webwave.dev CNAME .
 elcano-ipfs.workers.dev CNAME .
@@ -2408,6 +2426,8 @@ netfast.org CNAME .
 *.netfast.org CNAME .
 nichesite.org CNAME .
 *.nichesite.org CNAME .
+oundhertobeconsist.org CNAME .
+*.oundhertobeconsist.org CNAME .
 prohosts.org CNAME .
 *.prohosts.org CNAME .
 rumahweb.org CNAME .
