@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1795963920 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1795992780 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Nov 2026 14:52 UTC
-; Version: 2026.1129.1452.17
+; Last modified: 29 Nov 2026 22:53 UTC
+; Version: 2026.1129.2253.21
 ; Syntax: RPZ
-; Number of entries: 19448
+; Number of entries: 19442
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -1225,8 +1225,6 @@ conteudo.megasoft.com.br CNAME .
 *.conteudo.megasoft.com.br CNAME .
 shortlinks.com.br CNAME .
 *.shortlinks.com.br CNAME .
-solinks.com.br CNAME .
-*.solinks.com.br CNAME .
 bi.vitalmedbrasilia.com.br CNAME .
 *.bi.vitalmedbrasilia.com.br CNAME .
 wwon.com.br CNAME .
@@ -6189,8 +6187,6 @@ sgyan.com CNAME .
 *.sgyan.com CNAME .
 shadyurl.com CNAME .
 *.shadyurl.com CNAME .
-shareclicker.com CNAME .
-*.shareclicker.com CNAME .
 sharein.com CNAME .
 *.sharein.com CNAME .
 sharelinkpro.com CNAME .
@@ -8233,6 +8229,8 @@ bridg.ee CNAME .
 *.bridg.ee CNAME .
 bytr.ee CNAME .
 *.bytr.ee CNAME .
+cutt.ee CNAME .
+*.cutt.ee CNAME .
 eid.ee CNAME .
 *.eid.ee CNAME .
 enlac.ee CNAME .
@@ -9261,8 +9259,6 @@ go.thamrin.co.id CNAME .
 *.go.thamrin.co.id CNAME .
 datalisa.id CNAME .
 *.datalisa.id CNAME .
-docmti.id CNAME .
-*.docmti.id CNAME .
 fileku.id CNAME .
 *.fileku.id CNAME .
 gjk.id CNAME .
@@ -18251,8 +18247,6 @@ urlttb.top CNAME .
 *.urlttb.top CNAME .
 vnlink.top CNAME .
 *.vnlink.top CNAME .
-vttje.top CNAME .
-*.vttje.top CNAME .
 wndhj.top CNAME .
 *.wndhj.top CNAME .
 woah.top CNAME .

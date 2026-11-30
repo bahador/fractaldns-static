@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1795942500 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1795996680 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's DynDNS - guards against dynamic DNS abuse!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Nov 2026 08:55 UTC
-; Version: 2026.1129.0855.23
+; Last modified: 29 Nov 2026 23:58 UTC
+; Version: 2026.1129.2358.33
 ; Syntax: RPZ
-; Number of entries: 3882
+; Number of entries: 3880
 ;
 120v.ac CNAME .
 *.120v.ac CNAME .
@@ -140,6 +140,8 @@ no-ip.biz CNAME .
 *.no-ip.biz CNAME .
 noip.biz CNAME .
 *.noip.biz CNAME .
+ns01.biz CNAME .
+*.ns01.biz CNAME .
 ns02.biz CNAME .
 *.ns02.biz CNAME .
 onmypc.biz CNAME .
@@ -462,12 +464,8 @@ autumnhillsapts.com CNAME .
 *.autumnhillsapts.com CNAME .
 avandns.com CNAME .
 *.avandns.com CNAME .
-avrupa-atakoy.com CNAME .
-*.avrupa-atakoy.com CNAME .
 avrupa-koru.com CNAME .
 *.avrupa-koru.com CNAME .
-avrupaatakoy.com CNAME .
-*.avrupaatakoy.com CNAME .
 b0ne.com CNAME .
 *.b0ne.com CNAME .
 b0tnet.com CNAME .
