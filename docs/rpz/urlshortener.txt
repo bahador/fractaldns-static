@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796050320 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796078760 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Nov 2026 14:52 UTC
-; Version: 2026.1130.1452.53
+; Last modified: 30 Nov 2026 22:46 UTC
+; Version: 2026.1130.2246.59
 ; Syntax: RPZ
-; Number of entries: 19450
+; Number of entries: 19448
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -835,8 +835,6 @@ lnkr.au CNAME .
 *.lnkr.au CNAME .
 weflex.net.au CNAME .
 *.weflex.net.au CNAME .
-newquote.au CNAME .
-*.newquote.au CNAME .
 npath.au CNAME .
 *.npath.au CNAME .
 gracepoint.org.au CNAME .
@@ -4193,8 +4191,6 @@ f5yo.com CNAME .
 *.f5yo.com CNAME .
 faceboook-app.com CNAME .
 *.faceboook-app.com CNAME .
-fadurl.com CNAME .
-*.fadurl.com CNAME .
 fansurl.com CNAME .
 *.fansurl.com CNAME .
 fastserp.com CNAME .
@@ -9573,6 +9569,8 @@ biolnk.in CNAME .
 *.biolnk.in CNAME .
 bisadimasuk.in CNAME .
 *.bisadimasuk.in CNAME .
+bitley.in CNAME .
+*.bitley.in CNAME .
 biturl.in CNAME .
 *.biturl.in CNAME .
 bitw.in CNAME .

@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796029860 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796080680 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Nov 2026 09:11 UTC
-; Version: 2026.1130.0911.41
+; Last modified: 30 Nov 2026 23:18 UTC
+; Version: 2026.1130.2318.28
 ; Syntax: RPZ
-; Number of entries: 7132
+; Number of entries: 7128
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -1823,8 +1823,6 @@ sterlingharris.com CNAME .
 *.sterlingharris.com CNAME .
 dns.stirringphoto.com CNAME .
 *.dns.stirringphoto.com CNAME .
-dns.streamsmoke.com CNAME .
-*.dns.streamsmoke.com CNAME .
 vpn.stroialliance.com CNAME .
 *.vpn.stroialliance.com CNAME .
 la-doh.stuptech.com CNAME .
@@ -4685,8 +4683,6 @@ timmes.nl CNAME .
 *.timmes.nl CNAME .
 dns.tkhome.nl CNAME .
 *.dns.tkhome.nl CNAME .
-adguard.tmdproject.nl CNAME .
-*.adguard.tmdproject.nl CNAME .
 nat64.tuxis.nl CNAME .
 *.nat64.tuxis.nl CNAME .
 server01.vboekel.nl CNAME .
