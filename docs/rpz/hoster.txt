@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796079480 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796112000 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Badware Hoster - guards against malicious hosting services!
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Nov 2026 22:58 UTC
-; Version: 2026.1130.2258.54
+; Last modified: 01 Dec 2026 08:00 UTC
+; Version: 2026.1201.0800.57
 ; Syntax: RPZ
-; Number of entries: 2812
+; Number of entries: 2818
 ;
 come.ac CNAME .
 *.come.ac CNAME .
@@ -2232,6 +2232,8 @@ ilink-to.net CNAME .
 *.ilink-to.net CNAME .
 inbox24.net CNAME .
 *.inbox24.net CNAME .
+infinityfree.net CNAME .
+*.infinityfree.net CNAME .
 intoupload.net CNAME .
 *.intoupload.net CNAME .
 is-best.net CNAME .
@@ -2378,6 +2380,8 @@ cloudns.org CNAME .
 *.cloudns.org CNAME .
 cs-clan.org CNAME .
 *.cs-clan.org CNAME .
+czweb.org CNAME .
+*.czweb.org CNAME .
 dpdns.org CNAME .
 *.dpdns.org CNAME .
 eu5.org CNAME .
@@ -2498,6 +2502,8 @@ y0.pl CNAME .
 *.y0.pl CNAME .
 cloudns.pro CNAME .
 *.cloudns.pro CNAME .
+hostland.pro CNAME .
+*.hostland.pro CNAME .
 imrobpolit.pro CNAME .
 *.imrobpolit.pro CNAME .
 site.pro CNAME .
