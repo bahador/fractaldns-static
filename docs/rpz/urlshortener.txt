@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796283840 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796338200 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 03 Dec 2026 07:44 UTC
-; Version: 2026.1203.0744.07
+; Last modified: 03 Dec 2026 22:50 UTC
+; Version: 2026.1203.2250.20
 ; Syntax: RPZ
-; Number of entries: 19140
+; Number of entries: 19142
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -1585,6 +1585,8 @@ hlink.cc CNAME .
 *.hlink.cc CNAME .
 ijg.cc CNAME .
 *.ijg.cc CNAME .
+imgo.cc CNAME .
+*.imgo.cc CNAME .
 imgus.cc CNAME .
 *.imgus.cc CNAME .
 instalinks.cc CNAME .
@@ -3089,6 +3091,8 @@ adlvy.com CNAME .
 *.adlvy.com CNAME .
 adlyshort.com CNAME .
 *.adlyshort.com CNAME .
+admediacore.com CNAME .
+*.admediacore.com CNAME .
 adobefiles.com CNAME .
 *.adobefiles.com CNAME .
 adpanel.com CNAME .
@@ -4233,8 +4237,6 @@ francosolerio.com CNAME .
 *.francosolerio.com CNAME .
 freebiolink.com CNAME .
 *.freebiolink.com CNAME .
-freeshorten.com CNAME .
-*.freeshorten.com CNAME .
 freeshorturl.com CNAME .
 *.freeshorturl.com CNAME .
 freeshorturls.com CNAME .
@@ -9127,8 +9129,6 @@ bpk.id CNAME .
 *.bpk.id CNAME .
 clickurl.id CNAME .
 *.clickurl.id CNAME .
-shorturl.co.id CNAME .
-*.shorturl.co.id CNAME .
 go.thamrin.co.id CNAME .
 *.go.thamrin.co.id CNAME .
 fileku.id CNAME .
@@ -9731,8 +9731,6 @@ reurl.in CNAME .
 *.reurl.in CNAME .
 rhub.in CNAME .
 *.rhub.in CNAME .
-rusd.in CNAME .
-*.rusd.in CNAME .
 rwps.in CNAME .
 *.rwps.in CNAME .
 s4w.in CNAME .
@@ -10989,8 +10987,6 @@ miniurl.ir CNAME .
 *.miniurl.ir CNAME .
 modk.ir CNAME .
 *.modk.ir CNAME .
-n3y.ir CNAME .
-*.n3y.ir CNAME .
 ntbx.ir CNAME .
 *.ntbx.ir CNAME .
 onebio.ir CNAME .
@@ -11579,6 +11575,8 @@ kua.lat CNAME .
 *.kua.lat CNAME .
 mv88.lat CNAME .
 *.mv88.lat CNAME .
+tik.lat CNAME .
+*.tik.lat CNAME .
 whcs.law CNAME .
 *.whcs.law CNAME .
 1z.lc CNAME .
@@ -12513,6 +12511,8 @@ tuckers.link CNAME .
 *.tuckers.link CNAME .
 tunl.link CNAME .
 *.tunl.link CNAME .
+tweetable.link CNAME .
+*.tweetable.link CNAME .
 ubidata.link CNAME .
 *.ubidata.link CNAME .
 ubnt.link CNAME .
@@ -14053,6 +14053,8 @@ yogh.me CNAME .
 *.yogh.me CNAME .
 yoiz.me CNAME .
 *.yoiz.me CNAME .
+youfap.me CNAME .
+*.youfap.me CNAME .
 go.yusufipek.me CNAME .
 *.go.yusufipek.me CNAME .
 zapurl.me CNAME .
@@ -15703,8 +15705,6 @@ sc.org CNAME .
 *.sc.org CNAME .
 scbet88vvip.org CNAME .
 *.scbet88vvip.org CNAME .
-scbetgacorr.org CNAME .
-*.scbetgacorr.org CNAME .
 go.scify.org CNAME .
 *.go.scify.org CNAME .
 scrapcc.org CNAME .
@@ -16193,6 +16193,8 @@ t111.pro CNAME .
 *.t111.pro CNAME .
 tinurl.pro CNAME .
 *.tinurl.pro CNAME .
+tinygo.pro CNAME .
+*.tinygo.pro CNAME .
 titly.pro CNAME .
 *.titly.pro CNAME .
 tnyurl.pro CNAME .
