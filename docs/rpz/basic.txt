@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796458080 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796482980 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 05 Dec 2026 08:08 UTC
-; Version: 2026.1205.0808.26
+; Last modified: 05 Dec 2026 15:03 UTC
+; Version: 2026.1205.1503.36
 ; Syntax: RPZ
-; Number of entries: 186810
+; Number of entries: 186812
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -1317,6 +1317,8 @@ adstudio.cloud CNAME .
 *.adstudio.cloud CNAME .
 advortex.cloud CNAME .
 *.advortex.cloud CNAME .
+arachnet.cloud CNAME .
+*.arachnet.cloud CNAME .
 cartx.cloud CNAME .
 *.cartx.cloud CNAME .
 displayio.cloud CNAME .
@@ -2833,6 +2835,8 @@ alloviewroll.com CNAME .
 *.alloviewroll.com CNAME .
 allowandgo.com CNAME .
 *.allowandgo.com CNAME .
+allureanews.com CNAME .
+*.allureanews.com CNAME .
 allvideometrika.com CNAME .
 *.allvideometrika.com CNAME .
 almemardemurer.com CNAME .
@@ -12667,6 +12671,8 @@ brinktrayne.cyou CNAME .
 *.brinktrayne.cyou CNAME .
 calixcarduuscanduc.cyou CNAME .
 *.calixcarduuscanduc.cyou CNAME .
+camansiborane.cyou CNAME .
+*.camansiborane.cyou CNAME .
 cambevasonnies.cyou CNAME .
 *.cambevasonnies.cyou CNAME .
 cargueddasewechummer.cyou CNAME .
@@ -17821,6 +17827,8 @@ hikvision-cctv.su CNAME .
 *.hikvision-cctv.su CNAME .
 ipic.su CNAME .
 *.ipic.su CNAME .
+nvms9000.su CNAME .
+*.nvms9000.su CNAME .
 demand.supply CNAME .
 *.demand.supply CNAME .
 kaminari.systems CNAME .
