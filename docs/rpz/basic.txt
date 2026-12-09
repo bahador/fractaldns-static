@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796742060 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796770860 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 08 Dec 2026 15:01 UTC
-; Version: 2026.1208.1501.55
+; Last modified: 08 Dec 2026 23:01 UTC
+; Version: 2026.1208.2301.46
 ; Syntax: RPZ
-; Number of entries: 176892
+; Number of entries: 176858
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -6983,6 +6983,8 @@ job592.com CNAME .
 *.job592.com CNAME .
 joellipman.com CNAME .
 *.joellipman.com CNAME .
+joingroovy.com CNAME .
+*.joingroovy.com CNAME .
 joinmassive.com CNAME .
 *.joinmassive.com CNAME .
 joinsurf.com CNAME .
@@ -17773,8 +17775,6 @@ adkaora.space CNAME .
 *.adkaora.space CNAME .
 adspend.space CNAME .
 *.adspend.space CNAME .
-fickotstuk.space CNAME .
-*.fickotstuk.space CNAME .
 fubuki-umami.space CNAME .
 *.fubuki-umami.space CNAME .
 goid.space CNAME .
