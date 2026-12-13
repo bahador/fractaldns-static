@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797116400 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797174060 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 12 Dec 2026 23:00 UTC
-; Version: 2026.1212.2300.57
+; Last modified: 13 Dec 2026 15:01 UTC
+; Version: 2026.1213.1501.51
 ; Syntax: RPZ
-; Number of entries: 181676
+; Number of entries: 182018
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -35,6 +35,8 @@ ftd.agency CNAME .
 *.ftd.agency CNAME .
 mm-api.agency CNAME .
 *.mm-api.agency CNAME .
+adeptmind.ai CNAME .
+*.adeptmind.ai CNAME .
 adgentek.ai CNAME .
 *.adgentek.ai CNAME .
 adsensei.ai CNAME .
@@ -6995,6 +6997,8 @@ iseaskies.com CNAME .
 *.iseaskies.com CNAME .
 iskyworker.com CNAME .
 *.iskyworker.com CNAME .
+isnssdk.com CNAME .
+*.isnssdk.com CNAME .
 ispvh.com CNAME .
 *.ispvh.com CNAME .
 israelicoelome.com CNAME .
@@ -8655,8 +8659,6 @@ omnatuor.com CNAME .
 *.omnatuor.com CNAME .
 omniconvert.com CNAME .
 *.omniconvert.com CNAME .
-omnitagjs.com CNAME .
-*.omnitagjs.com CNAME .
 omniture.com CNAME .
 *.omniture.com CNAME .
 onaudience.com CNAME .
@@ -10269,8 +10271,6 @@ searchvity.com CNAME .
 *.searchvity.com CNAME .
 seaskydvd.com CNAME .
 *.seaskydvd.com CNAME .
-seaskylink.com CNAME .
-*.seaskylink.com CNAME .
 seaskypro.com CNAME .
 *.seaskypro.com CNAME .
 secpiqrprt.com CNAME .
@@ -10349,8 +10349,6 @@ sentinelpro.com CNAME .
 *.sentinelpro.com CNAME .
 seobundlekit.com CNAME .
 *.seobundlekit.com CNAME .
-sepkicks.com CNAME .
-*.sepkicks.com CNAME .
 seriouswheels.com CNAME .
 *.seriouswheels.com CNAME .
 seroundprince.com CNAME .
@@ -12019,8 +12017,6 @@ vcommission.com CNAME .
 *.vcommission.com CNAME .
 veertua.com CNAME .
 *.veertua.com CNAME .
-vegandietary.com CNAME .
-*.vegandietary.com CNAME .
 velaro.com CNAME .
 *.velaro.com CNAME .
 velocecdn.com CNAME .
@@ -18685,6 +18681,8 @@ cdn-gw-dv.vip CNAME .
 *.cdn-gw-dv.vip CNAME .
 dazzl.vip CNAME .
 *.dazzl.vip CNAME .
+googlie.vip CNAME .
+*.googlie.vip CNAME .
 gw-dv.vip CNAME .
 *.gw-dv.vip CNAME .
 jianpian.vip CNAME .
@@ -18889,8 +18887,6 @@ e3fbosf1tz3d.xyz CNAME .
 *.e3fbosf1tz3d.xyz CNAME .
 echojoy.xyz CNAME .
 *.echojoy.xyz CNAME .
-edkark.xyz CNAME .
-*.edkark.xyz CNAME .
 eldos.xyz CNAME .
 *.eldos.xyz CNAME .
 ember-static.xyz CNAME .
