@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797061500 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797116400 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 12 Dec 2026 07:45 UTC
-; Version: 2026.1212.0745.29
+; Last modified: 12 Dec 2026 23:00 UTC
+; Version: 2026.1212.2300.57
 ; Syntax: RPZ
-; Number of entries: 181708
+; Number of entries: 181676
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -1377,6 +1377,8 @@ smartlook.cloud CNAME .
 *.smartlook.cloud CNAME .
 stpd.cloud CNAME .
 *.stpd.cloud CNAME .
+traffective.cloud CNAME .
+*.traffective.cloud CNAME .
 valuad.cloud CNAME .
 *.valuad.cloud CNAME .
 vinit.cloud CNAME .
@@ -2353,6 +2355,8 @@ admaxium.com CNAME .
 *.admaxium.com CNAME .
 admedia.com CNAME .
 *.admedia.com CNAME .
+admediacore.com CNAME .
+*.admediacore.com CNAME .
 admediasales.com CNAME .
 *.admediasales.com CNAME .
 admedo.com CNAME .
@@ -4969,8 +4973,6 @@ divisiondrearilyunfiled.com CNAME .
 *.divisiondrearilyunfiled.com CNAME .
 diwu8.com CNAME .
 *.diwu8.com CNAME .
-djtrwjhlz.com CNAME .
-*.djtrwjhlz.com CNAME .
 dmndfrcstng.com CNAME .
 *.dmndfrcstng.com CNAME .
 dmpxs.com CNAME .
@@ -7297,8 +7299,6 @@ kookycommittee.com CNAME .
 *.kookycommittee.com CNAME .
 korlumo.com CNAME .
 *.korlumo.com CNAME .
-kosher-replacement.com CNAME .
-*.kosher-replacement.com CNAME .
 kostprice.com CNAME .
 *.kostprice.com CNAME .
 kqftc.com CNAME .
