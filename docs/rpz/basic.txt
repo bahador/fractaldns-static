@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797433380 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797462120 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 16 Dec 2026 15:03 UTC
-; Version: 2026.1216.1503.25
+; Last modified: 16 Dec 2026 23:02 UTC
+; Version: 2026.1216.2302.38
 ; Syntax: RPZ
-; Number of entries: 183002
+; Number of entries: 182974
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -103,8 +103,6 @@ m2.ai CNAME .
 *.m2.ai CNAME .
 mythex.ai CNAME .
 *.mythex.ai CNAME .
-ourdream.ai CNAME .
-*.ourdream.ai CNAME .
 powerad.ai CNAME .
 *.powerad.ai CNAME .
 pushy.ai CNAME .
@@ -199,8 +197,6 @@ ezca.asia CNAME .
 *.ezca.asia CNAME .
 oncustomer.asia CNAME .
 *.oncustomer.asia CNAME .
-rophim10.asia CNAME .
-*.rophim10.asia CNAME .
 selectmedia.asia CNAME .
 *.selectmedia.asia CNAME .
 tebrand.asia CNAME .
@@ -2889,6 +2885,8 @@ allfreecounter.com CNAME .
 *.allfreecounter.com CNAME .
 allmediadesk.com CNAME .
 *.allmediadesk.com CNAME .
+allooparmack.com CNAME .
+*.allooparmack.com CNAME .
 alloviewroll.com CNAME .
 *.alloviewroll.com CNAME .
 allowandgo.com CNAME .
@@ -14763,6 +14761,8 @@ o18.link CNAME .
 *.o18.link CNAME .
 spindl.link CNAME .
 *.spindl.link CNAME .
+stralia.link CNAME .
+*.stralia.link CNAME .
 tazaromikaz.link CNAME .
 *.tazaromikaz.link CNAME .
 temporary.link CNAME .
@@ -16919,6 +16919,8 @@ playfulcabin.pro CNAME .
 *.playfulcabin.pro CNAME .
 pleasantmelon.pro CNAME .
 *.pleasantmelon.pro CNAME .
+pusku.pro CNAME .
+*.pusku.pro CNAME .
 qntm.pro CNAME .
 *.qntm.pro CNAME .
 raw-name.pro CNAME .
@@ -17679,6 +17681,8 @@ devanture.com.sg CNAME .
 *.devanture.com.sg CNAME .
 infox.sg CNAME .
 *.infox.sg CNAME .
+advertise.sh CNAME .
+*.advertise.sh CNAME .
 hits.sh CNAME .
 *.hits.sh CNAME .
 webpu.sh CNAME .
