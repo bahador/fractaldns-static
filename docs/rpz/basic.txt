@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797692520 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797721380 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,8 +10,8 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 19 Dec 2026 15:02 UTC
-; Version: 2026.1219.1502.57
+; Last modified: 19 Dec 2026 23:03 UTC
+; Version: 2026.1219.2303.16
 ; Syntax: RPZ
 ; Number of entries: 184176
 ;
@@ -103,6 +103,8 @@ m2.ai CNAME .
 *.m2.ai CNAME .
 mythex.ai CNAME .
 *.mythex.ai CNAME .
+ourdream.ai CNAME .
+*.ourdream.ai CNAME .
 powerad.ai CNAME .
 *.powerad.ai CNAME .
 pushy.ai CNAME .
@@ -6829,8 +6831,6 @@ ist-track.com CNAME .
 *.ist-track.com CNAME .
 istbratty.com CNAME .
 *.istbratty.com CNAME .
-istod.com CNAME .
-*.istod.com CNAME .
 itbakit.com CNAME .
 *.itbakit.com CNAME .
 itponytaa.com CNAME .
