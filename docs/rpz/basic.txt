@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797752760 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797778980 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 20 Dec 2026 07:46 UTC
-; Version: 2026.1220.0746.35
+; Last modified: 20 Dec 2026 15:03 UTC
+; Version: 2026.1220.1503.34
 ; Syntax: RPZ
-; Number of entries: 185722
+; Number of entries: 185760
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -111,6 +111,8 @@ mythex.ai CNAME .
 *.mythex.ai CNAME .
 nexverse.ai CNAME .
 *.nexverse.ai CNAME .
+ourdream.ai CNAME .
+*.ourdream.ai CNAME .
 panxo.ai CNAME .
 *.panxo.ai CNAME .
 powerad.ai CNAME .
@@ -6885,8 +6887,6 @@ iseaskies.com CNAME .
 *.iseaskies.com CNAME .
 iskyworker.com CNAME .
 *.iskyworker.com CNAME .
-isnssdk.com CNAME .
-*.isnssdk.com CNAME .
 ispvh.com CNAME .
 *.ispvh.com CNAME .
 isstarsbuilding.com CNAME .
@@ -8239,6 +8239,8 @@ nesber.com CNAME .
 *.nesber.com CNAME .
 net-goal.com CNAME .
 *.net-goal.com CNAME .
+net-teaser.com CNAME .
+*.net-teaser.com CNAME .
 netadclick.com CNAME .
 *.netadclick.com CNAME .
 netandbytes.com CNAME .
@@ -15871,8 +15873,6 @@ pophandler.net CNAME .
 *.pophandler.net CNAME .
 popmonetizer.net CNAME .
 *.popmonetizer.net CNAME .
-powvideo.net CNAME .
-*.powvideo.net CNAME .
 preciso.net CNAME .
 *.preciso.net CNAME .
 premiumads.net CNAME .
@@ -17517,8 +17517,6 @@ reformal.ru CNAME .
 *.reformal.ru CNAME .
 rotaban.ru CNAME .
 *.rotaban.ru CNAME .
-rutarget.ru CNAME .
-*.rutarget.ru CNAME .
 sape.ru CNAME .
 *.sape.ru CNAME .
 sasisa.ru CNAME .
