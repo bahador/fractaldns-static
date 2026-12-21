@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797778980 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797807780 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 20 Dec 2026 15:03 UTC
-; Version: 2026.1220.1503.34
+; Last modified: 20 Dec 2026 23:03 UTC
+; Version: 2026.1220.2303.12
 ; Syntax: RPZ
-; Number of entries: 185760
+; Number of entries: 185738
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -4093,6 +4093,8 @@ charminglotus.com CNAME .
 *.charminglotus.com CNAME .
 chasedesk.com CNAME .
 *.chasedesk.com CNAME .
+chatursply.com CNAME .
+*.chatursply.com CNAME .
 chatwing.com CNAME .
 *.chatwing.com CNAME .
 chavoads.com CNAME .
