@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798585200 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798599600 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi LIGHT - basic protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 23:00 UTC
-; Version: 2026.1229.2300.41
+; Last modified: 30 Dec 2026 03:00 UTC
+; Version: 2026.1230.0300.31
 ; Syntax: RPZ
-; Number of entries: 202172
+; Number of entries: 202116
 ;
 script.ac CNAME .
 *.script.ac CNAME .
@@ -9441,8 +9441,6 @@ pockett3.com CNAME .
 *.pockett3.com CNAME .
 pocustrack.com CNAME .
 *.pocustrack.com CNAME .
-podbex.com CNAME .
-*.podbex.com CNAME .
 podcastswaves.com CNAME .
 *.podcastswaves.com CNAME .
 pointmediatracker.com CNAME .
@@ -18505,8 +18503,6 @@ agynarylanose.shop CNAME .
 *.agynarylanose.shop CNAME .
 fwqsaaqqqfsdaw.shop CNAME .
 *.fwqsaaqqqfsdaw.shop CNAME .
-getmc.shop CNAME .
-*.getmc.shop CNAME .
 growth.shop CNAME .
 *.growth.shop CNAME .
 mediaplus.shop CNAME .
